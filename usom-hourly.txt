@@ -557,6 +557,7 @@
 ||102.117.170.1^
 ||102.117.170.192^
 ||102.130.112.157^
+||102.134.21.33^
 ||102.134.35.160^
 ||102.135.95.102^
 ||102.207.250.188^
@@ -5201,6 +5202,7 @@
 ||196.251.117.179^
 ||196.251.118.205^
 ||196.251.121.142^
+||196.251.122.23^
 ||196.251.66.201^
 ||196.251.69.118^
 ||196.251.69.180^
@@ -10581,6 +10583,7 @@
 ||92.118.112.208^
 ||92.118.170.216^
 ||92.118.39.120^
+||92.118.39.160^
 ||92.118.39.3^
 ||92.119.159.25^
 ||92.204.215.25^
@@ -11237,6 +11240,7 @@
 ||a101firsaturunu.duckdns.org^
 ||a101haftaninbirgunindirimi.com^
 ||a101harca.shop^
+||a101harca.store^
 ||a101harcaharcabitmez.duckdns.org^
 ||a101harcaharcabitmezseri.duckdns.org^
 ||a101harcaharcabitttmez.xyz^
@@ -11445,6 +11449,7 @@
 ||ac123xlkdsdaxjk12kj3123c12.cfd^
 ||ac7mzp4xq9vkn2rt.cfd^
 ||acacacacacac.sbs^
+||acarfilo.site^
 ||acarfilogom.com.tr^
 ||acarmenkulkiymetler.org^
 ||acaronlinesube.com^
@@ -12335,6 +12340,7 @@
 ||ambercouncil.xyz^
 ||amberfielt.gifts^
 ||ambertalents.xyz^
+||amberterrace.gifts^
 ||ambistan.lat^
 ||ambitopv.com^
 ||ambivalencesmislabor.site^
@@ -12492,6 +12498,7 @@
 ||antaiyimin.com^
 ||antaiyimin.org^
 ||antalyaandtrstate.info^
+||antalyaaquariumtr.com^
 ||antalyalunex.com^
 ||antdqz.cc^
 ||antenoinvexabot.com^
@@ -12805,6 +12812,7 @@
 ||aracmuayenemtck.com^
 ||aracmuayenemtr.xyz^
 ||aracmuayenemtuvturk.com^
+||aracmuayenemtuvturk.lol^
 ||aracmuayenen.space^
 ||aracmuayenenburada.sbs^
 ||aracmuayenenburda.blogspot.com^
@@ -13867,6 +13875,7 @@
 ||basbugrentacar.com^
 ||base22.digital^
 ||basennwrpin.com^
+||basewise.cc^
 ||basitdom.click^
 ||basivurucu.duckdns.org^
 ||baskenslfmds.click^
@@ -14028,6 +14037,7 @@
 ||basvuruinternettalepleri.duckdns.org^
 ||basvurukontrlleri.rf.gd^
 ||basvurukuvytpromosyon.duckdns.org^
+||basvurular123675213.sbs^
 ||basvurularbasladitoki.cloud^
 ||basvurularbaslasdir.cloud^
 ||basvurularburdan.cfd^
@@ -14772,6 +14782,7 @@
 ||bilgilislemsayfasi.abrdns.com^
 ||bilgimahkeme.org^
 ||bilgimaliye.org^
+||bilgimerkezicepte7852.sbs^
 ||bilgin.gifts^
 ||bilgipanel.net^
 ||bilgipath.com^
@@ -14952,6 +14963,7 @@
 ||bireyselcep-mobilde.online^
 ||bireyselekranlarformlar.duckdns.org^
 ||bireyselformekrani.duckdns.org^
+||bireyselgarantifirsatlari.ph^
 ||bireyselimpttavm.com^
 ||bireyselonlineservisler.com^
 ||bireyselpttavm.com^
@@ -15462,6 +15474,7 @@
 ||brempak.surf^
 ||brempax.capital^
 ||brempo.org^
+||bremquill.info^
 ||brenden-maj-garantibbva.ph^
 ||brenvico.gifts^
 ||brestonakilq.com^
@@ -16952,6 +16965,7 @@
 ||cloudfilebridge.com^
 ||cloudflacecdn.com^
 ||cloudflare.bonto.run^
+||cloudflare2protection.com^
 ||cloudflareconfirm.com^
 ||cloudfront-021.s3.us-west-2.amazonaws.com^
 ||cloudguide.in^
@@ -18288,6 +18302,7 @@
 ||dogalrehberim.com^
 ||dogalvizyonum.com^
 ||dogarentkurumsalfilo.com^
+||dogrucicek.com^
 ||dogrudanbakis.com^
 ||dogrudanveriler.com^
 ||dogruduydunkralbenim.duckdns.org^
@@ -19049,6 +19064,7 @@
 ||egwrqgh.xyz^
 ||egyptivo.com^
 ||ehazine.org^
+||ehazineasliye.com^
 ||ehazineceza.com^
 ||ehazinedava.com^
 ||ehazinedosya.com^
@@ -19636,6 +19652,7 @@
 ||eshops-mobile.online^
 ||esicil.net^
 ||esicilgov.com^
+||esicilmaliye.com^
 ||esicilmaliye.net^
 ||esicilmaliye.org^
 ||esimmobilbilgiler.duckdns.org^
@@ -21027,12 +21044,14 @@
 ||frsatarlnal.com^
 ||frsatlaesbasvrkmnpya8123.online^
 ||frsatlarbyramaozel.shop^
+||frsatlarkmpnyabasv42942.online^
 ||frsatlarkmpnyabsv4123.info^
 ||frsattayzbir.com^
 ||frsattsonnnbsvrrkmpnyyaaa.art^
 ||frsattsonnnbsvrrkmpnyyaaa.click^
 ||frsattsonnnbsvrrkmpnyyaaa.live^
 ||frsattt-site.s3.eu-north-1.amazonaws.com^
+||frsltarkmpya3129.online^
 ||frsltarrkmpnyadsa124.93bdvrkmnpyadpsam.online^
 ||frsltrkmpnyabsvr.info^
 ||frsltrkmpnyabsvr.live^
@@ -21252,6 +21271,7 @@
 ||garandibasvru.cfd^
 ||garanitide-firsatlar.myonlineportal.de^
 ||garantam.com^
+||garantbbvatr.com^
 ||garantbvatr.com^
 ||garanthmn.art^
 ||garanti-2026-yolculugu.netlify.app^
@@ -21961,6 +21981,7 @@
 ||girislerbnasecaktiftr.com^
 ||girislerburdansk.duckdns.org^
 ||girisrandevuisleminiz.strangled.net^
+||girisreferans.pro^
 ||giriss-times.cfd^
 ||girisss-aktiff-sorsisteme.sbs^
 ||girisssulkesorguekraniniz.sbs^
@@ -24794,6 +24815,7 @@
 ||hmbodemeformu.com^
 ||hmbportal.com^
 ||hmbrandevu.com^
+||hmbrandevuformu.com^
 ||hmbsorgu.net^
 ||hmbsorgu.org^
 ||hmbuyap.com^
@@ -24801,6 +24823,7 @@
 ||hmbveznedar.com^
 ||hmbveznedar.online^
 ||hmbveznedar.org^
+||hmbvezneformu.com^
 ||hmeensin-snouc.net^
 ||hmenkanlsata.net^
 ||hmenlanlat.net^
@@ -25263,6 +25286,8 @@
 ||i-braun.com^
 ||i-mhrdnal.cfd^
 ||i-nfodegerler.com^
+||i-s-bankas.blog^
+||i-s-bankas.live^
 ||i-saglkrnd.cfd^
 ||i-sube-passwordentrypersonal-tr.my-homeip.net^
 ||i.binaner.com^
@@ -25373,6 +25398,7 @@
 ||igodenoji.world^
 ||igwamr.click^
 ||igwjt.click^
+||ihazinegovtrts196.b-cdn.net^
 ||ihbar155polisi.online^
 ||ihemenbasvur.club^
 ||ihemenbasvur.lol^
@@ -25985,6 +26011,7 @@
 ||irsatlargeldi.duckdns.org^
 ||irujykybi.site^
 ||is-01-ast.ols-img-12.workers.dev^
+||is-bankasi.live^
 ||is-bankasi.pro^
 ||is-mobilefirsatim.duckdns.org^
 ||is0ufy.info^
@@ -26085,6 +26112,7 @@
 ||islem-hizmet.com^
 ||islem-linkiniz.com^
 ||islem-ticaret-sepet-10.sbs^
+||islem-ticaret-sepet-35.sbs^
 ||islembilgisistemi.abrdns.com^
 ||islembilgitr.online^
 ||islemek-giris.casa^
@@ -26945,6 +26973,7 @@
 ||kacsklx1jkl23kxklsadcas13x12.sbs^
 ||kadersiz.shop^
 ||kadfmnenre.cfd^
+||kadifecicek.com^
 ||kadikoy-vitrini.shop^
 ||kadlkburdaartknapcagzburda37.art^
 ||kadslfgasdkfg.blogspot.com^
@@ -28813,6 +28842,7 @@
 ||laptopdrivers.gifts^
 ||lapyhomagot.world^
 ||laracitytravel.today^
+||larchhollowco.com^
 ||larchvalepoint.info^
 ||larek.vu^
 ||larkmeadowpress.info^
@@ -29777,6 +29807,7 @@
 ||maideloyaro.pro^
 ||mail-alsongroup-comupodatemailfbhjvssdnregklreighlknvlire1.pages.dev^
 ||mail-english.read-books.org^
+||mail-kafkas-tr.weebly.com^
 ||mail-mgm-gov-tr.weebly.com^
 ||mail-mofept-gov-pk-proposaluodatetokoria546hvghkdfgjhbhjdv.pages.dev^
 ||mail-mofept-gov-pk-verification2lerserverupdate84jhbhjgbhc.pages.dev^
@@ -29826,6 +29857,7 @@
 ||mailkeyboard.com^
 ||maill.ddns.net^
 ||maill.loginto.me^
+||mailmgm.weebly.com^
 ||mailpredicttogether.ink^
 ||mailpulsynk.xyz^
 ||mailtrixauvex.ink^
@@ -31029,6 +31061,7 @@
 ||microsoft365support.org^
 ||microsoftforms.securemailencryptit.com^
 ||microsoftonline.whitecarrot.app^
+||microsoftupdate.online^
 ||microupdate.me^
 ||midas.com.ng^
 ||midastrade.pro^
@@ -31424,6 +31457,7 @@
 ||mobiltalepfirsati.duckdns.org^
 ||mobiltebce.my-homeip.net^
 ||mobiltebcepte.my-homeip.de^
+||mobiltracikdenizbasvuru.vercel.app^
 ||mobiltrsepetleriniz-alim.online^
 ||mobilweb-hat-grn.casa^
 ||mobilyamerkezi.shop^
@@ -33105,6 +33139,7 @@
 ||omnidataflow7.lol^
 ||omnidataflow8.lol^
 ||omnidataflow9.lol^
+||omoye.vercel.app^
 ||omt2sj.info^
 ||omurluksorgupaneli.click^
 ||on-pssword.com^
@@ -39180,6 +39215,7 @@
 ||soniz.top^
 ||sonkezcalbenimicin.sbs^
 ||sonkmpnyalartukenyr1o1.shop^
+||sonkmpnyasbdrs4252.info^
 ||sonkonutislemleri.com^
 ||sonlkmalrkelr.com^
 ||sonmkarletlr.com^
@@ -40542,6 +40578,7 @@
 ||taklaciguvercinsevenlerdernegi.myshopify.com^
 ||taklasin.click^
 ||taklidimduzene.click^
+||taklscads.click^
 ||taksim-net.ink^
 ||taksitlievbasvuru.com^
 ||taktik-operational.ink^
@@ -40632,6 +40669,7 @@
 ||tapurandevuislemlerinz.web.app^
 ||tapurandevulari.web.app^
 ||tapurandevunkontrolu.cfd^
+||tapusal.web.app^
 ||tapuuhizlirndvulaninhmennnn.lat^
 ||tapuwebb.web.app^
 ||tapvetrsm.space^
@@ -40706,6 +40744,7 @@
 ||tarmkopmeratflndmrleri.does-it.net^
 ||tarmkoppmarkonls.blogdns.com^
 ||tarmkoppmarkonlsite.blogdns.com^
+||tarmkoppmarkonlsitecuk.blogdns.com^
 ||tarmkoppmarkonlsitevik.writesthisblog.com^
 ||tarmkopsddg.is-lost.org^
 ||tarmkopsddgg.dontexist.com^
@@ -41894,6 +41933,7 @@
 ||toplukonutidaresigungecmiyoryenibiseyolmasin.vercel.app^
 ||toplukonutsignalgiris.vercel.app^
 ||toplukonuttbilgial.site^
+||toplukonuttbilgialll.site^
 ||toplukonuttoki.com^
 ||topluluk-t.garden^
 ||topluluknet.org^
@@ -44815,6 +44855,7 @@
 ||www-listele-weptan-cpttb.myonlineportal.ch^
 ||www-lytb-cpte-webta.myonlineportal.ch^
 ||www-maptb-cepteyiz-ayrica.myonlineportal.ch^
+||www-mediacpt-veptn-tblt.myonlineportal.ch^
 ||www-membertb-cepte-weptan.myonlineportal.ch^
 ||www-mfa-gov-tm.dynns.com^
 ||www-mobilcepteteb-com-tr.my-homeip.de^
@@ -45140,6 +45181,7 @@
 ||xn--dhsssrascrod-d5b.shop^
 ||xn--dngdongsz-vpbh.xyz^
 ||xn--e-devlet-rapor-merkez-4gd.shop^
+||xn--ehli-snnet-nedir-diyanet-0sc.zuena.it^
 ||xn--firsatlar-kacmaz-neseli-gnler-9bd.com.tr^
 ||xn--fnakosyuz-vpb.com^
 ||xn--guven-oto-para-sjb.com^
@@ -45626,6 +45668,7 @@
 ||yeninokta.abrdns.com^
 ||yenipartibagisgovtr.sbs^
 ||yenipartidestek.duckdns.org^
+||yenipartiyanimda.com^
 ||yeniperspektif.site^
 ||yenitokibasvuru.online^
 ||yeniuyelereozelkampanya.com^
