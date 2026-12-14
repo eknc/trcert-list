@@ -20,6 +20,7 @@
 ||011rl.link^
 ||012492352.duckdns.org^
 ||01829374.duckdns.org^
+||018512666512.cloud^
 ||019d442a-endpoint.com^
 ||019d442e-endpoint.com^
 ||019d6860-endpoint.com^
@@ -1465,6 +1466,7 @@
 ||115.49.3.199^
 ||115.84.178.56^
 ||115.96.27.126^
+||115535235.sbs^
 ||11564694841326598450.duckdns.org^
 ||116.110.151.17^
 ||116.110.211.22^
@@ -7312,6 +7314,7 @@
 ||25825122.xyz^
 ||2591106860.cloud^
 ||2612611.xyz^
+||26126981262298.cloud^
 ||2616160175.cloud^
 ||2616766158.cloud^
 ||263737.sbs^
@@ -10032,6 +10035,7 @@
 ||5151510000.duckdns.org^
 ||51515151222.duckdns.org^
 ||515155555555555.duckdns.org^
+||516616002176.cloud^
 ||516867200712.cloud^
 ||5169426237609.cloud^
 ||518518.asia^
@@ -13791,6 +13795,7 @@
 ||akrafrontdesk.com^
 ||akrahoteltr.sbs^
 ||akronestermalhotel.com^
+||akronesthermalspa.com^
 ||akronneshotel.com^
 ||aksam-izeltas.dnsup.net^
 ||aksigortabankasigortaciligi.hediyemo.com^
@@ -15337,6 +15342,7 @@
 ||aviskirala.net^
 ||aviskiralama.duckdns.org^
 ||aviskiralama365.com^
+||aviskocrentacar.com^
 ||aviskocturkiye.com^
 ||aviskurumsal.org^
 ||aviskurumsalfilo.net^
@@ -15346,6 +15352,7 @@
 ||avisotokoc.net^
 ||avisotokocfilo.com^
 ||avisotokoconline.com^
+||avisotokocrezervasyon.com^
 ||avisotokocturkey.com^
 ||avisotomobilkiralama.com^
 ||avisotomotivfilo.com^
@@ -16742,6 +16749,7 @@
 ||bilopiddsade-cere.xyz^
 ||bilsesavasiyorumdahanelerle.sbs^
 ||bilukufere-gudazese.xyz^
+||bilyoner.vip^
 ||bim-aktuel.bounceme.net^
 ||bim-bim-bim.duckdns.org^
 ||bim-turkiye.pages.dev^
@@ -16868,6 +16876,7 @@
 ||bireyselyapikredimobilkampanya.vercel.app^
 ||bireyselyapikredimoblilgirisbasvuru.vercel.app^
 ||bireyselyapimobilekreditr.vercel.app^
+||birgulcicekci.com^
 ||birgulususebepolur.sbs^
 ||birgulususebepolur1.sbs^
 ||birikimkutusu.site^
@@ -18438,6 +18447,7 @@
 ||cepte-eylul.org.tr^
 ||cepte-eylul.web.tr^
 ||cepte-inter.my-homeip.de^
+||cepte-internet-sube.my-homeip.de^
 ||cepte-islemleriminz-garanti.duckdns.org^
 ||cepte-islemleriniz-garanti.duckdns.org^
 ||cepte-lndirim-flrsatlari.duckdns.org^
@@ -20001,6 +20011,7 @@
 ||dijitalbasvurukatilimi.sbs^
 ||dijitalbbvaagiiriisincepte36422.top^
 ||dijitalbbvaagirsim46523.top^
+||dijitalbbvvaa3251.top^
 ||dijitalbbvvaagirisincepte2531.top^
 ||dijitalbilgi-giris.sbs^
 ||dijitalbilgi-giriskampanya.sbs^
@@ -20536,6 +20547,8 @@
 ||e-dev-toki-gov-basvuru-dev.site^
 ||e-dev-toki-gov-basvuru.site^
 ||e-devlet-kap-s.vercel.app^
+||e-devlet-merkez-raporu.xyz^
+||e-devlet-merkez-risk-raporu.xyz^
 ||e-devlet-pandemiyardimdestegi.ph^
 ||e-devlet-platform.vip^
 ||e-devlet-portal-giris.haksizfil.cfd^
@@ -20668,6 +20681,7 @@
 ||e5v2e66hle4e4shs.eth64.de^
 ||e74678f4-f.b-cdn.net^
 ||e7xq3vkn9zmp4lra.cfd^
+||e9fe9el63l55l39s.opik.net^
 ||e9t6r.com^
 ||eadalet.online^
 ||eadaletceza.com^
@@ -21290,6 +21304,7 @@
 ||emekliiprmsynnkmpnybsvrr.online^
 ||emeklilere-cepteteb-com.my-homeip.de^
 ||emeklilere-promosyon.cloud^
+||emeklilerefirsatlar.com^
 ||emeklilerepromosyonw2824.myonlineportal.de^
 ||emeklilerepromosyonw28242.myonlineportal.ch^
 ||emeklilik-promosyon.com^
@@ -22849,6 +22864,8 @@
 ||flashbasvurugiris543453.sbs^
 ||flashbasvurular1254356.sbs^
 ||flashbasvurular89456.sbs^
+||flashbasvurularceptehemenbasvur125342346435.com^
+||flashbasvurularceptehemenbasvur2354334.com^
 ||flashbasvurularceptehemenbasvur3453412.sbs^
 ||flashbasvurularincepte1546322.sbs^
 ||flashbasvurun495633.sbs^
@@ -23269,6 +23286,7 @@
 ||gamgambomgam.shop^
 ||gami.companyfeel.cfd^
 ||gaminjet.com^
+||gamivora.click^
 ||gamsterb.ink^
 ||gamzecicekcilik.com^
 ||gandonmartinez.duckdns.org^
@@ -24162,6 +24180,7 @@
 ||gol.to^
 ||goldavscar.com^
 ||goldblueapp.shop^
+||goldcaravsfilo.com^
 ||golden-digger.art^
 ||goldenbrook.gifts^
 ||goldencarfilo.com^
@@ -27516,6 +27535,7 @@
 ||ilan-alisverisi-sepeti.com^
 ||ilan-detay102.com^
 ||ilan-detay106.com^
+||ilan-detay109.com^
 ||ilan-get-onayi.online^
 ||ilan-get-siparis.online^
 ||ilan-getonay.online^
@@ -27571,6 +27591,7 @@
 ||ilanim-onay-762211.com^
 ||ilanim-onay-762212.com^
 ||ilanim-onay-762213.com^
+||ilanislemleriniz.com^
 ||ilanlarim-sepetin.pro^
 ||ilanlarin-hemen-burada.com^
 ||ilanlarin-satislari-online.com^
@@ -38355,6 +38376,7 @@
 ||randevhziemtbst.store^
 ||randevu-bilgi.it.com^
 ||randevu-merkez-hekim.lol^
+||randevu-tkgm.lat^
 ||randevu.12855w652.cfd^
 ||randevu.vilan.online^
 ||randevucunuz.com^
@@ -38404,6 +38426,7 @@
 ||randevusalisler.com^
 ||randevusorgulamamhrsonline.duckdns.org^
 ||randevusuzgunlerden.duckdns.org^
+||randevutkgm.bio.link^
 ||randevutuvturkorg.duckdns.org^
 ||randevuunicin.com^
 ||randevuvaktii.com^
@@ -43028,6 +43051,8 @@
 ||tarmkooperatfide.blogdns.com^
 ||tarmkoopermarke.blogdns.com^
 ||tarmkoopmarhgh.blogdns.com^
+||tarmkoopmarhghdaakt.blogdns.com^
+||tarmkoopmarhghdaaktto.blogdns.com^
 ||tarmkoopmarkdgh.from-ia.com^
 ||tarmkoopmarket-onl.blogdns.com^
 ||tarmkoopmarketonline.blogdns.com^
@@ -43072,11 +43097,13 @@
 ||tarmkopsdggqonline.dyndns-pics.com^
 ||tarmkopsdggqonlinemah.doesntexist.com^
 ||tarmkopsdsanaldaonlyn.is-certified.com^
+||tarmkopsdsanaldaonlynda.dyndns-office.com^
 ||tarmkpmarkonlin.blogdns.com^
 ||tarmkpmarkonlinsg.from-ok.com^
 ||tarmkpmarkonlinsgg.dyndns-pics.com^
 ||tarmkpmarkonlinsggq.dnsdojo.com^
 ||tarmkpmarkonlinsggq.dyndns-remote.com^
+||tarmkposdg.is-found.org^
 ||tarmksdonlnsddgf.dontexist.com^
 ||tarmonlnsdfg.from-fl.com^
 ||tarmsk.from-oh.com^
@@ -43611,6 +43638,7 @@
 ||tells-vendors-speech-taste.trycloudflare.com^
 ||telvexi.com^
 ||telvoro.onl^
+||temelgidasizkalmadiye.cfd^
 ||temelsepet.com.tr^
 ||temiz182ara.xyz^
 ||temizlikyapiyoruz.click^
@@ -44803,6 +44831,7 @@
 ||trmobilyapigirisonlinetr.vercel.app^
 ||trmskelr.store^
 ||trndyl.medianova.com^
+||trndyol.pages.dev^
 ||trnewsel.com^
 ||trnewsio.com^
 ||trnewsku.com^
@@ -44844,6 +44873,7 @@
 ||trukcnaonscas.ooguy.com^
 ||trulitesupport.com^
 ||trumore-t0gg.com^
+||trumore-t10.com^
 ||trumore.online^
 ||trumore.org^
 ||trumoredesign.com^
@@ -45988,6 +46018,7 @@
 ||valuenticeau.com^
 ||valueparcel.shop^
 ||valuerstudio.com^
+||valuet-bcpt-vptan2.myonlineportal.ch^
 ||valvenira.vu^
 ||vancarsfilo.com^
 ||vankedileri.kedi-baklicisi.shop^
@@ -47164,6 +47195,7 @@
 ||www-ceptetepde-emekli.my-homeip.de^
 ||www-ceptetepden-emekliye.my-homeip.de^
 ||www-cf.com^
+||www-chargeweb-cptb-vptan1.myonlineportal.ch^
 ||www-codtbde-extend-list.myonlineportal.ch^
 ||www-comment-tb-ayrica.myonlineportal.ch^
 ||www-comms-ayricalik-tbde.myonlineportal.ch^
@@ -48090,6 +48122,7 @@
 ||yereavsy.net^
 ||yerfilo.com^
 ||yerkalenec.lol^
+||yerli-oto.com^
 ||yerlivemillielektrikli.com^
 ||yerx2xc232.duckdns.org^
 ||yesilin-garantisi.xyz^
@@ -48256,6 +48289,7 @@
 ||yolarackiralama.com.tr^
 ||yolcu.obilet-mobil.uk^
 ||yolcu.obilet-tr.uk^
+||yolcu360bayi.com^
 ||yolcu360filosu.com^
 ||yolcuarabakirala.com.tr^
 ||yolcuarabakiralama.com.tr^
