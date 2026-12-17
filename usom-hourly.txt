@@ -13952,6 +13952,8 @@
 ||aktivasyonsagla.duckdns.org^
 ||aktivetealla.vercel.app^
 ||aktlurunler.blogspot.com^
+||aktradeall.com^
+||aktradeup.com^
 ||aktuel-a-1-0-1.duckdns.org^
 ||aktuel-bim-bim.duckdns.org^
 ||aktuel-firsatlar-bim.duckdns.org^
@@ -13994,6 +13996,7 @@
 ||akyaman-lodrefiku.lol^
 ||akyatirim-tr.cfd^
 ||akyatirim.info^
+||akyatirim.online^
 ||akyquiz.site^
 ||al-g.myonlineportal.ch^
 ||al-rndev-smdi-hemen.duckdns.org^
@@ -15497,6 +15500,7 @@
 ||avisfilorezervasyon.net^
 ||avisfilotr.com^
 ||avisfilotr.net^
+||avishavalimani.com^
 ||aviskirala.com^
 ||aviskirala.net^
 ||aviskiralama.duckdns.org^
@@ -15518,6 +15522,7 @@
 ||avisotomobilkiralama.com^
 ||avisotomotivfilo.com^
 ||avisrent.net^
+||avisrentacartr.com^
 ||avisrentacarturkiye.com^
 ||avisrental.fun^
 ||avisresmionlinesozlesme.ltd^
@@ -15576,6 +15581,8 @@
 ||avsaracmerkezi.com^
 ||avsbaerd.giize.com^
 ||avsbayi.com^
+||avsbireyselkirala.com^
+||avsbireyselkiralama.com^
 ||avscarfilo.net^
 ||avscarfilogom.com^
 ||avscarfilom.com^
@@ -15640,7 +15647,9 @@
 ||avsgrouprentgo.online^
 ||avsguncel.com^
 ||avsguncelkirala.com^
+||avshemenkiralama.com^
 ||avshepyaninda.com^
+||avshizlikirala.com^
 ||avsilecomtr.com^
 ||avskirala.net^
 ||avskirala.online^
@@ -15667,6 +15676,7 @@
 ||avskurumsalarac.com^
 ||avskurumsalkirala.com^
 ||avskurumsalotomotiv.com^
+||avsmerkezfilo.com^
 ||avsoto.com^
 ||avsotocar.net^
 ||avsotocars.com^
@@ -19724,6 +19734,7 @@
 ||dasasasas.nicepage.io^
 ||dasasasasas.nicepage.io^
 ||dasasdfdswerwrttxcz87.click^
+||dasdasddasdas.site^
 ||dasdasds.online^
 ||dasdoytvcvxcvkjl88.click^
 ||dasfgasdafasda.shop^
@@ -20178,6 +20189,7 @@
 ||dijiitaalbbvvaa4658.top^
 ||dijiitalbbvaa85432.top^
 ||dijiitalbbvvaa23514.top^
+||dijiitallbbvvaa2351235.top^
 ||dijionline-kampanya.sbs^
 ||dijionline-siparis.sbs^
 ||dijionline-siparisim.sbs^
@@ -20428,6 +20440,7 @@
 ||dnyakdrsylerleugrsyz.blog^
 ||dnzbnk.duckdns.org^
 ||dnzbnkpsmnbsvrlrhmnyararlan.site^
+||dnzgiyimstyle.store^
 ||dnzmnkulonline.com^
 ||dnztr.cfd^
 ||dnzzzzzzzz.duckdns.org^
@@ -20739,6 +20752,7 @@
 ||dxaxdasklcklqwexl123x1.cyou^
 ||dybgiris.com^
 ||dybgirisim.com^
+||dybinves.com^
 ||dybinvest.com^
 ||dybkatilim.com^
 ||dybportfoy.com^
@@ -21324,6 +21338,7 @@
 ||einfazuyap.org^
 ||einfazuzlasma.com^
 ||einfazuzlasma.org^
+||ejaavcerc.giize.com^
 ||ejecen.com^
 ||ejet-ticaretin1.online^
 ||ejet-ticaretin2.online^
@@ -22171,6 +22186,7 @@
 ||ew7hlfy9skhhseulwhees.srv64.de^
 ||ewepejehy.online^
 ||ewmb-of-turkey.loan^
+||ewqeuwqewqewq.site^
 ||ewrberveqwrbwerh.click^
 ||ewrfdsfsd.com^
 ||ewwewnewnen.com^
@@ -22875,6 +22891,7 @@
 ||fileoceanhammer.sbs^
 ||fileonline365market.shop^
 ||fileonlinemagaza.b-cdn.net^
+||fileonlineteslimat.com^
 ||filepazarison.giize.com^
 ||filepremium24market.shop^
 ||filerubyfolder.sbs^
@@ -23148,11 +23165,13 @@
 ||flashbasvurularceptehemenbasvur12523446435.com^
 ||flashbasvurularceptehemenbasvur125342346435.com^
 ||flashbasvurularceptehemenbasvur134634335.com^
+||flashbasvurularceptehemenbasvur15462344335.com^
 ||flashbasvurularceptehemenbasvur16537612335.com^
 ||flashbasvurularceptehemenbasvur2354334.com^
 ||flashbasvurularceptehemenbasvur3453412.sbs^
 ||flashbasvurularceptehemenbasvur6542334.com^
 ||flashbasvurularceptehemenbasvur885852335.com^
+||flashbasvurularhemenbasvur234345335.sbs^
 ||flashbasvurularincepte1546322.sbs^
 ||flashbasvurun495633.sbs^
 ||flashforward.longviews.ai^
@@ -24735,6 +24754,7 @@
 ||gratis.gscmec.com^
 ||gratis.ianmaffett.com^
 ||gratis.iynsed.com^
+||gratis.jayrodrigo.com^
 ||gratis.jonestonic.com^
 ||gratis.kasihinfo.com^
 ||gratis.kywestfest.com^
@@ -24902,6 +24922,7 @@
 ||guncelanalizmerkezi.com^
 ||guncelatlas.site^
 ||guncelbasvurularimobilde.sbs^
+||gunceldenizmenu.vercel.app^
 ||gunceldosyalarim.com^
 ||gunceldunyahaber.com^
 ||guncelgarantimerkezcozumislemleri.online^
@@ -25072,6 +25093,7 @@
 ||guvenli-alisveris-hizmeti.org^
 ||guvenli-alisveris-tr.online^
 ||guvenli-alisverislerin.shop^
+||guvenli-alisvers.com^
 ||guvenli-basvuru.online^
 ||guvenli-hizmet.online^
 ||guvenli-odeme-yap.xyz^
@@ -26351,6 +26373,7 @@
 ||herseysznlegzzel.sbs^
 ||herseyyeneartkboyleoldusendegel.info^
 ||hertkestyer.duckdns.org^
+||hervdcvawer.giize.com^
 ||hervurdugumuzgol.click^
 ||heryereherkesehaberverin.sbs^
 ||herykenan.duckdns.org^
@@ -30924,6 +30947,7 @@
 ||kralnactrmbleyabsrm.click^
 ||kraltanponret3.duckdns.org^
 ||kramazprcarandevu.web.app^
+||krapianto.cfd^
 ||krasentiqo.one^
 ||kraterart.com.victororbis.com^
 ||kratoslep.duckdns.org^
@@ -34822,6 +34846,7 @@
 ||newsoria.online^
 ||newspeakly.com^
 ||newsportalx.com^
+||newspraberthne.duckdns.org^
 ||newsquark.top^
 ||newsrom.com^
 ||newssjs.com^
@@ -36057,6 +36082,7 @@
 ||onlinerandevuportalekranlarimizdir.duckdns.org^
 ||onlinereferansfba.com^
 ||onlinereklamlarmeta.cfd^
+||onlinerizecaysatisi.click^
 ||onlinesepet.store^
 ||onlinesepet.xyz^
 ||onlinesepetimde.shop^
@@ -43578,6 +43604,7 @@
 ||tarmkoopmarketcecev.blogdns.com^
 ||tarmkoopmarketonline.blogdns.com^
 ||tarmkoopmarkhcc.duckdns.org^
+||tarmkoopmarkonlnodeme.blogdns.com^
 ||tarmkoopmarksonl.blogdns.com^
 ||tarmkoopmarksonline.blogdns.com^
 ||tarmkoopmarksonlinea.cechire.com^
@@ -48670,6 +48697,7 @@
 ||yenidenbasladi.beer^
 ||yenidengor.abrdns.com^
 ||yenidengoruntule.abrdns.com^
+||yenidenizmobilmenu.vercel.app^
 ||yenidenteklif.abrdns.com^
 ||yenidom1.shop^
 ||yenidommkadir.shop^
@@ -49334,6 +49362,7 @@
 ||zfwalfjcadcswlfjwsdfw.sbs^
 ||zg5mkr7q.apexharvestor.digital^
 ||zgj1tam9.space^
+||zgrristt.lxi.be^
 ||zh-diskgenius.com.cn^
 ||zhangnan.com^
 ||zhcnn.com^
