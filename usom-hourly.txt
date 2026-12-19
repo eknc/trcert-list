@@ -31854,6 +31854,7 @@
 ||leadnivo.xyz^
 ||leadpro.click^
 ||leadway.cyou^
+||leafniva.gifts^
 ||leafpoliceman.com^
 ||leafvella.gifts^
 ||leakops.sanchez.tr^
@@ -45864,6 +45865,7 @@
 ||trendyol-siparistamamla.com^
 ||trendyol-siparistamamla.com.tr^
 ||trendyol-siparistamamla.online^
+||trendyol-two-arts-kadin-925-ayar-gumus-kugu-kolye-p-107310.pages.dev^
 ||trendyol-two-arts-kadin-925-ayar-gumus-kugu-kolye-p-107335.pages.dev^
 ||trendyol.e-hizmetler-35.sbs^
 ||trendyol.guvenli-hizmet.online^
@@ -45968,6 +45970,7 @@
 ||trezorfirmwareupdate.com^
 ||trezorstart.com^
 ||trezorstart.net^
+||trgarantix.win^
 ||trgirisacikdenizkayit.vercel.app^
 ||trguncel.vip^
 ||trguvenli-siparis.online^
