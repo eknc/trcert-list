@@ -2016,6 +2016,7 @@
 ||128.1.44.38^
 ||128.14.210.58^
 ||128.14.225.164^
+||128.14.226.191^
 ||128.140.115.231^
 ||128.140.120.188^
 ||128.140.36.37^
@@ -2099,6 +2100,7 @@
 ||130.94.102.111^
 ||130.94.102.52^
 ||130.94.108.151^
+||130.94.114.30^
 ||130.94.122.108^
 ||130.94.123.86^
 ||130.94.16.97^
@@ -2127,6 +2129,7 @@
 ||131.123.40.98^
 ||131.123.43.239^
 ||131.153.13.235^
+||131.162.125.176^
 ||131.174.164.238^
 ||131.186.24.57^
 ||131.196.243.123^
@@ -2183,6 +2186,8 @@
 ||134.122.200.91^
 ||134.122.203.148^
 ||134.122.203.179^
+||134.122.208.174^
+||134.122.208.181^
 ||134.122.30.157^
 ||134.122.38.73^
 ||134.175.132.222^
@@ -2741,6 +2746,7 @@
 ||146.19.191.108^
 ||146.19.191.85^
 ||146.19.213.18^
+||146.19.213.229^
 ||146.19.213.36^
 ||146.19.216.119^
 ||146.19.216.120^
@@ -5310,6 +5316,7 @@
 ||185.22.153.228^
 ||185.22.154.73^
 ||185.220.172.2^
+||185.220.236.52^
 ||185.220.59.104^
 ||185.221.153.121^
 ||185.221.174.184^
@@ -6376,7 +6383,9 @@
 ||198.44.129.56^
 ||198.44.129.88^
 ||198.44.171.80^
+||198.44.51.39^
 ||198.44.51.43^
+||198.44.58.7^
 ||198.46.149.104^
 ||198.46.158.172^
 ||198.46.178.135^
@@ -12949,6 +12958,7 @@
 ||94.154.172.210^
 ||94.154.172.43^
 ||94.154.32.171^
+||94.154.32.198^
 ||94.154.35.115^
 ||94.154.35.208^
 ||94.154.35.99^
@@ -13153,6 +13163,7 @@
 ||96.126.191.254^
 ||96.126.191.99^
 ||96.31.67.39^
+||96.44.157.145^
 ||96.44.168.70^
 ||96.44.189.109^
 ||96.44.191.157^
@@ -15057,6 +15068,7 @@
 ||arabahemenkirala.net^
 ||arabahemenkirala.online^
 ||arabakiralamafilom.com^
+||arabakiralamago.com.tr^
 ||arabam--paribu.com^
 ||arabam-paribu.com^
 ||arabaprotokol.com^
@@ -17257,6 +17269,7 @@
 ||biesmanscars.biz^
 ||big-proinvest.info^
 ||bigbossbro777.com^
+||bigbullmarketing.com^
 ||bigdes.site^
 ||bigflaredefence.com^
 ||bigniggadick.ignorelist.com^
@@ -17527,6 +17540,7 @@
 ||bireyselyapikredimobilkampanya.vercel.app^
 ||bireyselyapikredimoblilgirisbasvuru.vercel.app^
 ||bireyselyapimobilekreditr.vercel.app^
+||birfilo.online^
 ||birgulcicekci.com^
 ||birgulususebepolur.sbs^
 ||birgulususebepolur1.sbs^
@@ -19254,6 +19268,7 @@
 ||cepteteb-kredim.my-homeip.de^
 ||cepteteb-merkeziislemler.my-homeip.de^
 ||cepteteb-mobil-bankacilik.my-homeip.de^
+||cepteteb-mobile.my-homeip.de^
 ||cepteteb-mobilim.my-homeip.de^
 ||cepteteb-online.com^
 ||cepteteb-pro.my-homeip.de^
@@ -22868,6 +22883,7 @@
 ||extremeadventure.org^
 ||extstb.anyevonline.com^
 ||eyezh.com^
+||eyfmd.com^
 ||eylkmpykcmz.duckdns.org^
 ||eylul-burada.biz.tr^
 ||eylul-burada.com.tr^
@@ -22914,6 +22930,7 @@
 ||f12c38259e.nxcli.io^
 ||f13682ae-e.b-cdn.net^
 ||f1ledenlcer.giize.com^
+||f1maimigp.com^
 ||f221fmyzfx0922b.icu^
 ||f2g8z.com^
 ||f2k9m.com^
@@ -22970,6 +22987,7 @@
 ||facebook-login-facebook-web-secure-fast.ph^
 ||facebook-login-facebook-web-urgent.ph^
 ||facebook-login-facebook-web-verify-now.ph^
+||facebook-login-facebook-web-verify-secure.ph^
 ||facebook-login-facebook-web-win-secure-now.ph^
 ||facebook-login-facebook-web-win-urgent.ph^
 ||facebook-login-facebook-web-win.ph^
@@ -22977,6 +22995,7 @@
 ||facebook-login-facebook-win-extrabigfast.ph^
 ||facebook-login-facebook-win-extrabigwinfast.ph^
 ||facebook-login-facebook-win-extrarewardfastbig.ph^
+||facebook-login-facebook-win-extrarewardfastsecure.ph^
 ||facebook-login-facebook-win-reward-fast.ph^
 ||facebook-login-facebook-win-webnew.ph^
 ||facebook-login-facebook-win-websignup.ph^
@@ -23004,6 +23023,7 @@
 ||facebook-login-in-tokyo.net.ph^
 ||facebook-login-in-ve.com.ph^
 ||facebook-login-indonesa-intl.com.ph^
+||facebook-login-info.ph^
 ||facebook-login-instant-bd.com.ph^
 ||facebook-login-instant-de.com.ph^
 ||facebook-login-instant-de.net.ph^
@@ -23020,6 +23040,7 @@
 ||facebook-login-jakarta-sa.net.ph^
 ||facebook-login-largo.com.ph^
 ||facebook-login-lisbon.com.ph^
+||facebook-login-locked-verification-login.ph^
 ||facebook-login-login-extra.ph^
 ||facebook-login-login-nz-asia.com.ph^
 ||facebook-login-login.blogspot.com^
@@ -23033,14 +23054,20 @@
 ||facebook-login-page-password-change-now.ph^
 ||facebook-login-page-secure.ph^
 ||facebook-login-page-seven.vercel.app^
+||facebook-login-page-trusted-confirm.ph^
+||facebook-login-page-trusted-login.ph^
+||facebook-login-page-trusted-reset.ph^
 ||facebook-login-paris-lyon.com.ph^
 ||facebook-login-paris41.com.ph^
 ||facebook-login-problem.ph^
 ||facebook-login-secure-page.ph^
 ||facebook-login-team-validate.ph^
+||facebook-login-tool.ph^
 ||facebook-login-urgent-reset.ph^
 ||facebook-login-usa-ny.com.ph^
 ||facebook-login-verify.ph^
+||facebook-login-vn-help.ph^
+||facebook-login-vn.ph^
 ||facebook-login-webinar-za.ph^
 ||facebook-login10deal.com.ph^
 ||facebook-login123bet.com.ph^
@@ -23072,6 +23099,7 @@
 ||facebook-update-verify-now.ph^
 ||facebook-uzerinden-basvuru-formu.duckdns.org^
 ||facebook-uzerinden-basvuru-islemi.webredirect.org^
+||facebook-verification-login.com.ph^
 ||facebook-verification-system-alert.com.ph^
 ||facebook-verification-system-confirm-verify.ph^
 ||facebook-verification-system-safe.ph^
@@ -23086,6 +23114,7 @@
 ||facebooklogin-bank-xyz.ph^
 ||facebooklogin-distribution.com.ph^
 ||facebooklogin-fashion.com.ph^
+||facebooklogin-fastwallet.ph^
 ||facebooklogin-government.ph^
 ||facebooklogin-help-beta.ph^
 ||facebooklogin-industrial-info.ph^
@@ -23137,6 +23166,7 @@
 ||facebooklogindatabases-media.ph^
 ||facebooklogineditorbiz.ph^
 ||facebooklogineditordeal.ph^
+||facebookloginemail-teamtrace.ph^
 ||facebookloginentrada.com.ph^
 ||facebookloginentrance.com.ph^
 ||facebookloginentranceloginpage.ph^
@@ -23145,8 +23175,11 @@
 ||facebookloginextrapage.com.ph^
 ||facebooklogineye.com.ph^
 ||facebookloginf.com.ph^
+||facebookloginfactoryfairband.ph^
+||facebookloginfactoryfaith.com.ph^
 ||facebookloginfactoryfaith.ph^
 ||facebookloginfactoryfaithtests.ph^
+||facebookloginfactorytests.com.ph^
 ||facebookloginfactorytests.ph^
 ||facebookloginfairbandeyewears.ph^
 ||facebookloginfairbandfactory.org.ph^
@@ -23174,11 +23207,18 @@
 ||facebookloginfashion-farmers.ph^
 ||facebookloginfashion-finances.ph^
 ||facebookloginfilms.com.ph^
+||facebookloginfinance-banking2.ph^
+||facebookloginfinance-banking3.ph^
+||facebookloginfinance-banking4.ph^
+||facebookloginfinance-banking5.ph^
+||facebookloginfinance-banking6.ph^
+||facebookloginfinance-banking7.ph^
 ||facebookloginfinance-brokers.ph^
 ||facebookloginfinance-loans.ph^
 ||facebookloginfinance-rich.ph^
 ||facebookloginfinanceforum.com.ph^
 ||facebookloginfinancehelp.com.ph^
+||facebookloginfinancehelpline.com.ph^
 ||facebookloginfitnesspage.com.ph^
 ||facebookloginflight.com.ph^
 ||facebookloginfloristonline.com.ph^
@@ -23547,6 +23587,7 @@
 ||filekurumsalsatisplatformumarket.shop^
 ||fileless-storage-s3.cc^
 ||filelocker.locker^
+||filemagazakampanyalariplatformu.sbs^
 ||filemarblegarden.sbs^
 ||filemarket.sbs^
 ||filemarketi.com.tr^
@@ -23582,6 +23623,7 @@
 ||filessubesi.giize.com^
 ||filessubgunskcm.giize.com^
 ||fileswiftonline.cloud^
+||filetopluuruntedarikmarket.sbs^
 ||filev2.getsession.org^
 ||filevelvettractor.sbs^
 ||fileyilbasi.cfd^
@@ -27232,6 +27274,7 @@
 ||hglsyuklegecissystem.cfd^
 ||hglsyuklme.cfd^
 ||hgmyrtmy.sbs^
+||hgnklghtu.top^
 ||hgodemes.duckdns.org^
 ||hgs-bakye-yuklme.art^
 ||hgs-e-bayi.lol^
@@ -32097,6 +32140,7 @@
 ||kumbara.iyiliginmucitleri.com^
 ||kumuhuguduere-sederete.lol^
 ||kunaz.xyz^
+||kunlun999.cc^
 ||kunnvffeyt.giize.com^
 ||kunumalima.duckdns.org^
 ||kunveytgiris.duckdns.org^
@@ -32217,6 +32261,7 @@
 ||kyametvktndenelrypczac.blog^
 ||kydrmassanadmdglsn.com^
 ||kyfyvuwifdukctqyggto.supabase.co^
+||kykcamasirhanerandevusistemi.com.tr^
 ||kykdosyamisorgula.com^
 ||kykdosyasorgulama.com^
 ||kykdosyasorgulama.net^
@@ -32326,6 +32371,7 @@
 ||lasneyor.duckdns.org^
 ||lastarackiralama.com^
 ||lastikdunyam.com^
+||lastikizmir.com^
 ||lastikkolik.com^
 ||lastiksepet.com^
 ||lastikvitrin.com^
@@ -32493,6 +32539,7 @@
 ||lhhlh8l2333h62l5.flashhub.net^
 ||liamseitfor.top^
 ||lib.evsahibibasvuru.com^
+||libgyjka.top^
 ||librarycurrents.duckdns.org^
 ||libren-web.ink^
 ||license.claude-pro.com^
@@ -32597,6 +32644,7 @@
 ||livangiyiimtasarimevix.duckdns.org^
 ||live-sportsnews.com^
 ||live-war-map.com^
+||liveghotbfg.top^
 ||liveheadline.sbs^
 ||livemicrosft.com^
 ||liveoakfarmsllc.com^
@@ -35773,6 +35821,7 @@
 ||netcdndev.in^
 ||netcheckr.cyou^
 ||netcorps.ru^
+||netcraft.gifts^
 ||netdocusign.kecifang.net^
 ||neteller-garantibbva.ph^
 ||netfacebookloginassistantphsssssssss.com.ph^
@@ -36206,6 +36255,7 @@
 ||nodemyayun.otax.store^
 ||noedjsetertas.duckdns.org^
 ||noelcarfilogom.com^
+||noelcicekcilik.com^
 ||noevara.shop^
 ||nofaceapo.bounceme.net^
 ||nofun.lol^
@@ -36249,6 +36299,7 @@
 ||norteviaproject.com^
 ||north-faceturkiye.com^
 ||north-star.vip^
+||northbridgeads.com^
 ||northernavenue.info^
 ||northhorizon.company^
 ||northquietude.top^
@@ -45090,6 +45141,7 @@
 ||tcbddk.com^
 ||tcbmtrcumhurbaskanligiuygulama10.com.ph^
 ||tcbmtrcumhurbaskanligiuygulama7.com.ph^
+||tcbsvr.com^
 ||tcbtk.com^
 ||tcbtk.org^
 ||tcdogrula.com^
@@ -47548,6 +47600,8 @@
 ||ucuz-urunler-burada.org.tr^
 ||ucuz.obilet-mobil.uk^
 ||ucuz.obilet-tr.uk^
+||ucuzablietr.click^
+||ucuzatr.click^
 ||ucuzindirimlliurun.com^
 ||ucuzshop.online^
 ||ucuzundaucuzua101.click^
