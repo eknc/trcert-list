@@ -581,6 +581,7 @@
 ||101ligiris.xyz^
 ||101marketleravantaji.com^
 ||101olayindirimleriyle.duckdns.org^
+||101online-alisveris.com^
 ||101onlinemerkezlersistem.pages.dev^
 ||101onlinetakipkampanyasi.sbs^
 ||101sanalmarketimsatinal.my^
@@ -13767,11 +13768,13 @@
 ||acik-deniz-online.my-homeip.de^
 ||acik-deniz.my-homeip.de^
 ||acik-web-gir.casa^
+||acikaktifekran.abrdns.com^
 ||acikdeniz-denizbankasi.com.ph^
 ||acikdenizde.my-homeip.net^
 ||acikdenizkayitbilgi.vercel.app^
 ||acikdenizlere.my-homeip.de^
 ||acikdenlzmobilmenu.vercel.app^
+||acikekran.abrdns.com^
 ||acikekranbasvurulari.sbs^
 ||acikgundem.cyou^
 ||aciklayici-klagr-edinim.myonlineportal.ch^
@@ -14222,6 +14225,7 @@
 ||akeepleiadfavus.top^
 ||akefsmblsbbe.duckdns.org^
 ||akfilorentacar.com^
+||akilli-coin.online^
 ||akillicepmarket.com^
 ||akillisaatt.duckdns.org^
 ||akillisechim.today^
@@ -14844,6 +14848,7 @@
 ||anpagros.com^
 ||anpagross.it.com^
 ||anpagross.online^
+||anpagross.website^
 ||anpagross.xyz^
 ||anpagrossla.cfd^
 ||anpayilbasi.com^
@@ -18245,6 +18250,7 @@
 ||btcturk-kripto.zendesk.com^
 ||btcturk-kripto1781772972.zendesk.com^
 ||btcturk-platform.com^
+||btcturk-sahibi.pages.dev^
 ||btcturk.digital^
 ||btcturk.kriptom.cc^
 ||btcturk.kriptom.info^
@@ -20742,6 +20748,7 @@
 ||dijiitaallbbvaa791102.top^
 ||dijiitalbbvaa85432.top^
 ||dijiitalbbvvaa23514.top^
+||dijiitalkanal452344234.sbs^
 ||dijiitalkanal4563231.sbs^
 ||dijiitallbbvvaa2351235.top^
 ||dijiitallbbvvaa78945.top^
@@ -23138,6 +23145,9 @@
 ||facebookloginextrapage.com.ph^
 ||facebooklogineye.com.ph^
 ||facebookloginf.com.ph^
+||facebookloginfactoryfaith.ph^
+||facebookloginfactoryfaithtests.ph^
+||facebookloginfactorytests.ph^
 ||facebookloginfairbandeyewears.ph^
 ||facebookloginfairbandfactory.org.ph^
 ||facebookloginfairbandfactorytests.com.ph^
@@ -25396,6 +25406,7 @@
 ||gov12366.com^
 ||govcia.ru^
 ||govct.tr^
+||govee-turkiye.com^
 ||govegm.my.id^
 ||gover.top^
 ||goveridash.co^
@@ -26585,6 +26596,7 @@
 ||harberdarolsendeherseydengelbasr.biz^
 ||harberza.blog^
 ||harbidenyesbibies.dpdns.org^
+||harbimisxkampnya.online^
 ||harca-harca-bittmez.duckdns.org^
 ||harcaharca-co.liveon.site^
 ||harcaharcabiteremezsin.duckdns.org^
@@ -28730,6 +28742,7 @@
 ||ilan-siparis-servisi.online^
 ||ilan-siparis-tr.online^
 ||ilan-siparishizmetleri.sbs^
+||ilan-siparishizmetleri.shop^
 ||ilan-siparishzmetleri.sbs^
 ||ilan.hizmet-islememleri.com^
 ||ilanda-sepetim-1091.com^
@@ -31622,8 +31635,11 @@
 ||kokfiloarackiralama.com^
 ||kolay-kredi-basvuru.cloud^
 ||kolay-merkez-hekim.lol^
+||kolayarabakirala.com.tr^
 ||kolayarabakirala.net^
+||kolayarabakiralama.com.tr^
 ||kolayarabakiralama.net^
+||kolayarackirala.com.tr^
 ||kolayarackirala.net^
 ||kolayarackiralama.net^
 ||kolaybirsekkilde.sbs^
@@ -31979,6 +31995,7 @@
 ||kreyzduck.duckdns.org^
 ||krezi-merkezleri.duckdns.org^
 ||kri-t.myonlineportal.ch^
+||kripto-alani.online^
 ||kripto-borsa.online^
 ||kripto-btc-turkbonus20.com^
 ||kripto-coin.online^
@@ -32623,6 +32640,7 @@
 ||lkklaooapaaa.shop^
 ||lkkredi.cfd^
 ||lklink.click^
+||lklkopratafmarleldl.groks-the.info^
 ||lkntansr.net^
 ||lkoparatifmarlkeld.blogdns.com^
 ||lkopearatmfked.from-la.net^
@@ -40941,6 +40959,8 @@
 ||sadeceonlinheroz101.ct.ws^
 ||sadeconbfirsatlartrsdv.blogdns.com^
 ||sadeconfitlartrsdv1o1.blogdns.com^
+||sadeconlfsitozelfirsatlardabrdarti.blogspot.com^
+||sadeconlfsitozelfirsatlardabudaartik.blogspot.com^
 ||sadeconlfsitozelfirsatlardabugn.blogspot.com^
 ||sadecosnfirsatlar1o1d.blogdns.com^
 ||sadecsonlirnefirsatlar.blogdns.com^
@@ -41502,6 +41522,7 @@
 ||sahibindencom.ileservishizmetleri.com^
 ||sahibindendestekkasko.com^
 ||sahibindenekstra.com^
+||sahibindenget.ilan-siparishizmetleri.shop^
 ||sahibindenget.ilan-siparishzmetleri.sbs^
 ||sahibindenget.ilanislemleri.com^
 ||sahibindengets.ileservishizmetleri.com^
@@ -41853,6 +41874,7 @@
 ||seagalnssteavens.com^
 ||seahorsemethod.com^
 ||searchdocumentsfree.com^
+||searchora.gifts^
 ||seavibes.surf^
 ||sebebimolmasinlar1.sbs^
 ||sec-check-it.top^
@@ -43788,6 +43810,7 @@
 ||stableroot.digital^
 ||stablewebsystems.de^
 ||stackpathcloud.com^
+||stackway.gifts^
 ||staging.deep-eprime.app^
 ||staging.knskjb.info^
 ||stakelotemax-fin.com^
@@ -44050,6 +44073,7 @@
 ||supportedge33.onmicrosoft.com^
 ||supportedge39.onmicrosoft.com^
 ||supy-veb-graned.myonlineportal.ch^
+||surarackirala.com.tr^
 ||surat-kargo.guvenli-hizmet.online^
 ||suratfilo.com^
 ||suratkargotakip.com^
@@ -44840,6 +44864,7 @@
 ||tarim667oyed.nicepage.io^
 ||tarimbirlikmarket.com^
 ||tarimkapinda.com^
+||tarimko.duckdns.org^
 ||tarimkoop.app^
 ||tarimkoop.com^
 ||tarimkooparatif.vercel.app^
@@ -44859,6 +44884,7 @@
 ||tarimkopmarketonlinee.blogdns.com^
 ||tarimkopmarketonlineee.blogdns.com^
 ||tarimkopmrket.giize.com^
+||tarimkredii.duckdns.org^
 ||tarimkredikoop.vercel.app^
 ||tarimkredimarket.vercel.app^
 ||tarimmarketgece.blogdns.com^
@@ -44920,7 +44946,9 @@
 ||tarmkoopmslggc.blogspot.com^
 ||tarmkooponlnvcn.blogdns.com^
 ||tarmkooponlnvcntr.blogdns.com^
+||tarmkooponlnvcntraikato.cechire.com^
 ||tarmkooponlnvcntrcanik.blogdns.com^
+||tarmkooponlnvcntrcanikz.blogdns.com^
 ||tarmkoopsd-markt.blogdns.com^
 ||tarmkoopsfhd.blogdns.com^
 ||tarmkoopsfmarksonln.blogdns.com^
@@ -44950,6 +44978,7 @@
 ||tarmkopsdsanaldaonlynda.dyndns-office.com^
 ||tarmkopsghkm.serveftp.org^
 ||tarmkopsmar.duckdns.org^
+||tarmkopsmarkt.blogdns.com^
 ||tarmkopson.giize.com^
 ||tarmkopsvcc.is-found.org^
 ||tarmkosgmark.shacknet.biz^
@@ -44961,6 +44990,7 @@
 ||tarmkposdg.is-found.org^
 ||tarmkposdgagakto.hobby-site.com^
 ||tarmksdonlnsddgf.dontexist.com^
+||tarmkspofsg.sells-for-u.com^
 ||tarmonlnsdfg.from-fl.com^
 ||tarmsk.from-oh.com^
 ||tarmskoopmarkonl.groks-this.info^
@@ -45856,6 +45886,7 @@
 ||tkkg-edvtapkonv.online^
 ||tkkkoop.sbs^
 ||tkkoop-online.app^
+||tkkoop.duckdns.org^
 ||tkkoop.vercel.app^
 ||tkkoopalisveris.app^
 ||tkkoopindirimson.duckdns.org^
@@ -45875,8 +45906,10 @@
 ||tkooparatifmrked.gotdns.com^
 ||tkoopgunmey.duckdns.org^
 ||tkoopjet.sbs^
+||tkoopkrdmey.duckdns.org^
 ||tkoopmarket.app^
 ||tkoopmeygun.duckdns.org^
+||tkoopmrkmartn.duckdns.org^
 ||tkoopngo.com.tr^
 ||tkoopt.duckdns.org^
 ||tkopgunlermey.duckdns.org^
@@ -46129,6 +46162,7 @@
 ||toonie-bot.com^
 ||toonworks.surf^
 ||tooourhow.shop^
+||toopmarkt.duckdns.org^
 ||toothingduel.pro^
 ||top-la-gel-e-hrs-ey-bur-adan.life^
 ||top-sec.oss-cn-beijing.aliyuncs.com^
@@ -46914,6 +46948,7 @@
 ||ttkasimaralik2026.site^
 ||ttkkmmmevmmynn.org^
 ||ttkl.cc^
+||ttkoop.duckdns.org^
 ||ttkpqa.buzz^
 ||ttmobilhattasima.com.tr^
 ||ttmorandevularinizx.duckdns.org^
@@ -50180,6 +50215,7 @@
 ||yeni-parti-bagis.com^
 ||yeni-parti.uk^
 ||yeni-safha.guru^
+||yeni-token.online^
 ||yeni500dsa.nicepage.io^
 ||yeni5d7h6cc.nicepage.io^
 ||yeniayaozel-gr.myonlineportal.ch^
@@ -50323,6 +50359,7 @@
 ||yilbasi.hizmetleri.basvuru.jjhsdofkfkd51.click^
 ||yilbasi.hizmetleri.basvuru.ofodofkfkd.click^
 ||yilbasikampnyasi.bsvrprmsyn4353.online^
+||yilbasikuruyemiscisi.com^
 ||yilbasinaozelkmpya.9821bsvrkmpnya.online^
 ||yilbasiozelfirsatlar.biz.tr^
 ||yilbasiozelfirsatlar.com.tr^
