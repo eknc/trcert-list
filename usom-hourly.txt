@@ -1,6 +1,7 @@
 ||000000--3.blogspot.com^
 ||0000000---3.blogspot.com^
 ||0000000--3.blogspot.com^
+||00000000---3.blogspot.com^
 ||0000000055555.duckdns.org^
 ||0000000333.duckdns.org^
 ||000000044444.duckdns.org^
@@ -5829,6 +5830,7 @@
 ||1907mehrese.xyz^
 ||19083232.click^
 ||191.107.91.119^
+||191.124.237.251^
 ||191.124.255.246^
 ||191.124.255.77^
 ||191.217.210.1^
@@ -9100,6 +9102,7 @@
 ||42213212254122455122455224593.xyz^
 ||42213212254122455122455224594.xyz^
 ||42213212254122455122455224595.xyz^
+||42213212254122455122455224596.xyz^
 ||4226541e-3.b-cdn.net^
 ||4234234asda.duckdns.org^
 ||423432423432.duckdns.org^
@@ -14872,6 +14875,7 @@
 ||alisveris-sepetinde-20.sbs^
 ||alisveris-sepetinde-25.sbs^
 ||alisveris.lol^
+||alisveris.my-homeip.de^
 ||alisveriscebinde.store^
 ||alisverisde.click^
 ||alisverisepet-islem-10.sbs^
@@ -17567,6 +17571,7 @@
 ||bendenynarvdalsn.lol^
 ||bendigo-homesa.info^
 ||benefasts-fhgs2.com^
+||benettonshopturkiye.com^
 ||benibirdahanezamangorcen.click^
 ||benim-teb-bankam.myonlineportal.at^
 ||benimadimkenankamberseninlegoruscez.com^
@@ -19990,6 +19995,7 @@
 ||claremcfaulltc.szfeisi.com^
 ||claritydesk.blog^
 ||clariven.gifts^
+||clarksturkiyemagaza.com^
 ||claro-garantibbva.com.ph^
 ||claro-hepsiburada-hepsiburada.com.ph^
 ||claro-trendyol-trendyol.com.ph^
@@ -20157,6 +20163,7 @@
 ||cocacola-careerhub.com^
 ||cocacola-hr.com^
 ||cocacola-meetings.com^
+||cocacola-turkiye.com^
 ||cocinternal.com^
 ||coco-fun2.com^
 ||coco2-hram.com^
@@ -20344,6 +20351,8 @@
 ||corplegalassistdoc.pro^
 ||corporateitservicellc.onmicrosoft.com^
 ||corralos.beer^
+||corteiz-tr.com^
+||corteizturkiye.com^
 ||corveno.today^
 ||corvilo.shop^
 ||corvilo.site^
@@ -20975,6 +20984,7 @@
 ||denizbank-tahsilat-test.freyavoice.workers.dev^
 ||denizbank.bonusbasvur.cfd^
 ||denizbank.com.ph^
+||denizbank.kredibasit.com^
 ||denizbank.mobilbasvur.cfd^
 ||denizbank.ozelekran.cfd^
 ||denizbankampanyasi.sanmadarbeler.cfd^
@@ -21231,6 +21241,7 @@
 ||dijiitalkanal22342344234.sbs^
 ||dijiitalkanal22523124234.sbs^
 ||dijiitalkanal23465744234.sbs^
+||dijiitalkanal2424714.sbs^
 ||dijiitalkanal452344234.sbs^
 ||dijiitalkanal453426542631.sbs^
 ||dijiitalkanal4563231.sbs^
@@ -24370,6 +24381,7 @@
 ||fisios3-velit95.sbs^
 ||fisios5-amet89.sbs^
 ||fissler-turkiye.com^
+||fisslerturkiye.com^
 ||fitcore.gifts^
 ||fitlevel.sbs^
 ||fitlino.gifts^
@@ -24508,6 +24520,7 @@
 ||flyntora.com^
 ||flyskyenterprise.com^
 ||fmfis-sharepoint-fallsmetal.cncsinks.com^
+||fmronls.com^
 ||fmrvpn.net^
 ||fmvncjdljs.shop^
 ||fn.aerosourceasia.com^
@@ -24602,6 +24615,8 @@
 ||frawlix.com^
 ||frdgdwqdw.duckdns.org^
 ||fred-reasons-loads-blocks.trycloudflare.com^
+||fredperry-turkiye.com^
+||fredperryturkiyes.com^
 ||free-internet-turkey.blogspot.com^
 ||free-turkishairlines.ph^
 ||freebeiye.eu.org^
@@ -24977,6 +24992,7 @@
 ||garanti.abrdns.com^
 ||garanti.bb.va-tr.com^
 ||garanti.giris.yansitek.cam^
+||garanti.kredibasit.com^
 ||garanti.vva8.com^
 ||garanti45465456465465.duckdns.org^
 ||garantiadresfinans.cloud^
@@ -26403,6 +26419,7 @@
 ||guvencelisiparisler.com^
 ||guvencicek.com^
 ||guvende-ilans-get.xyz^
+||guvende-sepetin-online-12.sbs^
 ||guvende-sepetin-online-24.sbs^
 ||guvende-sepetin-online-5.sbs^
 ||guvendealimlarimiz.com^
@@ -27706,6 +27723,7 @@
 ||herangelmek.duckdns.org^
 ||heranheryerde-ekstra.com^
 ||heranimsenledunyine.sbs^
+||herbalife-turkiye.com^
 ||herbosfinx.com^
 ||herdammhs.duckdns.org^
 ||heredacigepy.com^
@@ -31489,6 +31507,7 @@
 ||kekkskknnncccce.com^
 ||kekrswwwsan.blogspot.com^
 ||keldarux.vu^
+||kelebek.com^
 ||keliminekio.giize.com^
 ||kelkalicaz.xyz^
 ||kellea.hegikeiroz.workers.dev^
@@ -31596,6 +31615,7 @@
 ||kgm.fkdmv.top^
 ||kgm.gkfpe.cc^
 ||kgm.govtt.site^
+||kgm.gptcg.eu.cc^
 ||kgm.gxmbgl.help^
 ||kgm.hhtfrm.help^
 ||kgm.hmxkaz.help^
@@ -33877,6 +33897,7 @@
 ||luqiuid91.com^
 ||lurox.bond^
 ||lusepo-takinorami.lol^
+||lutfenbekleyiinyukleniyor399501.blogspot.com^
 ||lutfenbekleyiinyukleniyor39956.blogspot.com^
 ||lutfenbekleyin789.blogspot.com^
 ||lutfenbekleyinyukleniyor306.blogspot.com^
@@ -36477,6 +36498,7 @@
 ||neselievler.com^
 ||nesenbununfarkindanedepolisfarkinda2.duckdns.org^
 ||nesenbununfarkindasinnedepolisfarkinda.duckdns.org^
+||nespressoturkiye.com^
 ||nesrincicek.com^
 ||nestcart.homes^
 ||nestledawn.org^
@@ -39364,6 +39386,8 @@
 ||pinekoskim.giize.com^
 ||pingapp.site^
 ||pinkfels.shop^
+||pinkpalmpuff-turkiye.com^
+||pinkpalmpuffturkiye.com^
 ||pinkpawgo.org^
 ||pinkyslauncher.com^
 ||pinnacle-labs.lat^
@@ -40322,6 +40346,7 @@
 ||pueedusstaff.unaux.com^
 ||puhomu.com^
 ||pulharc.com^
+||pullandbearturkiye.com^
 ||pulse-g.my-homeip.de^
 ||pulse-vol.com^
 ||pulse.spiritlink.lol^
@@ -40334,6 +40359,8 @@
 ||pulseyn.com^
 ||pulsynk.org^
 ||pulturturizm.com^
+||puma-turkiye.com^
+||pumaromaturkiye.com^
 ||pumpinlil.top^
 ||punchbowl.cyou^
 ||punisherservis.alwaysdata.net^
@@ -42446,6 +42473,7 @@
 ||sameylulkaldi.duckdns.org^
 ||samiads-946c93444c3e.herokuapp.com^
 ||samoaworshipcentre.shop^
+||samsoniteturkiye.com^
 ||samsosi.net^
 ||samuraiayikrsnnnz.duckdns.org^
 ||samuraiaykkolnnn.duckdns.org^
@@ -42896,6 +42924,7 @@
 ||sendeburadabizimlle.online^
 ||sendeburadahepkalbizle.com^
 ||sendeburadanhizlicaal.com^
+||sendeburadanuzagagitme.com^
 ||sendeburdanbakbize45.ink^
 ||sendegarantlolsendekazan80.click^
 ||sendegartnbuldahsel252.click^
@@ -43739,6 +43768,7 @@
 ||skdijital.com^
 ||skdkasdasda.shop^
 ||skechers-turkey.com^
+||skechersturkiyefiyati.com^
 ||skeegulduz.blog^
 ||sketchworksy.com^
 ||skibidiproliv.com^
@@ -46863,6 +46893,7 @@
 ||togg.cam^
 ||togg.casa^
 ||togg.cc^
+||togg.geostatix.com^
 ||togg.lat^
 ||togg.life^
 ||togg.live^
@@ -47890,6 +47921,7 @@
 ||tunexia.gifts^
 ||tunnelbase.space^
 ||tupegu.com^
+||tupperware-turkiye.com^
 ||tupras-islamictradings.com^
 ||turansorgupanel.xyz^
 ||turansystems2.xyz^
@@ -48735,6 +48767,7 @@
 ||usumatapir.space^
 ||ut.hdojbt.info^
 ||ut.w7ywfw.info^
+||utanckeosn.gleeze.com^
 ||utilitygoods.shop^
 ||utkjvyhcgfdscyvtufc.lat^
 ||utosekn24c.giize.com^
@@ -49395,6 +49428,7 @@
 ||vlvlvlvlvl1.sbs^
 ||vlvlvlvlvl3.sbs^
 ||vmehfxdafrdebrdyz.sbs^
+||vmkgame3.xyz^
 ||vmobilgoranlidijitalmenu.xyz^
 ||vmobqlunsw.localto.net^
 ||vmtunlocker-rh.top^
@@ -50994,6 +51028,7 @@
 ||yapikredi-worldsubem.ph^
 ||yapikredi.com.ph^
 ||yapikredi.giris.2g0c.com^
+||yapikredi.kredibasit.com^
 ||yapikredibireyselmobileorgtr.vercel.app^
 ||yapikredidijitalkampanya.vercel.app^
 ||yapikredifaizsiz.urganltd.com^
