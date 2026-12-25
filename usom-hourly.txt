@@ -21820,6 +21820,7 @@
 ||e-online-ilan-sepet.com^
 ||e-online-ilan-sepetim.com^
 ||e-onlineislemlerim.rf.gd^
+||e-onlinesbm.org^
 ||e-patsturkpatent.org^
 ||e-rndval.cfd^
 ||e-rndval.com^
@@ -46644,6 +46645,7 @@
 ||togg.life^
 ||togg.live^
 ||togg.lol^
+||togg.netlify.app^
 ||togg.pro^
 ||togg.top^
 ||togg.website^
