@@ -40117,6 +40117,7 @@
 ||pttavm.ilan-mobilde.com^
 ||pttavm.ilan-sepetimde.com^
 ||pttavm.ilan-sepetlerimiz-buradan.com^
+||pttavm.ilan-webde.com^
 ||pttavm.ilanda-sepetim-1097.com^
 ||pttavm.ilanda-siparislerim.com^
 ||pttavm.ilanlar.duckdns.org^
