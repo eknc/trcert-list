@@ -552,6 +552,7 @@
 ||101010100101001101001.duckdns.org^
 ||10101010111.viewdns.net^
 ||1010101011101011011.webredirect.org^
+||101010111010101101.webredirect.org^
 ||101011110101.myddns.me^
 ||1010140ileheemen.webredirect.org^
 ||10101firsattl.duckdns.org^
@@ -19504,6 +19505,7 @@
 ||cdns3.51quickfox.cn^
 ||cdntestconnect.com^
 ||cdrfdmrkt.cfd^
+||cdscsbebd.giize.com^
 ||ce2dcdb7-3.b-cdn.net^
 ||ce953a0eb08246617b7f849486c4b26a7af37e9d2e8f0e13b3ae1bf0da8a70a.xyz^
 ||ceaswadereli-viplifere.xyz^
@@ -21273,6 +21275,7 @@
 ||dijiitaallbbvaa791102.top^
 ||dijiitalbbvaa85432.top^
 ||dijiitalbbvvaa23514.top^
+||dijiitalkanal19115.sbs^
 ||dijiitalkanal19235.sbs^
 ||dijiitalkanal202627.sbs^
 ||dijiitalkanal22342344234.sbs^
@@ -23304,6 +23307,7 @@
 ||ev-basvuru-toplu.com^
 ||ev-olimgren-ade.myonlineportal.ch^
 ||evastatasd.giize.com^
+||evasyuton.gleeze.com^
 ||evatandas.org^
 ||evatandasbilgi.org^
 ||evatandasceza.com^
@@ -36571,6 +36575,7 @@
 ||neravella.com^
 ||neraviona.xyz^
 ||nerbacfvd.giize.com^
+||nerbasdve.giize.com^
 ||nerdebudommarka34.info^
 ||nerdeydin.sbs^
 ||nerelix.shop^
@@ -45909,6 +45914,7 @@
 ||tarmkoopmarksghc.blogdns.com^
 ||tarmkoopmarksghonlne.blogdns.com^
 ||tarmkoopmarksgitruykekre.blogdns.org^
+||tarmkoopmarksgitruykneh.blogdns.com^
 ||tarmkoopmarksgv.blogdns.org^
 ||tarmkoopmarksgvitley.blogdns.org^
 ||tarmkoopmarksgvitruy.blogdns.org^
@@ -45962,6 +45968,7 @@
 ||tarmkopmsrkdf.is-a-llama.com^
 ||tarmkopmsrrkdflleyey.endofinternet.org^
 ||tarmkopmsrrkdflleykay.endofinternet.org^
+||tarmkopmsrrkdflleykuy.gotdns.org^
 ||tarmkopmsrrkdflruyley.dontexist.org^
 ||tarmkoppmarkonls.blogdns.com^
 ||tarmkoppmarkonlsite.blogdns.com^
@@ -46612,6 +46619,7 @@
 ||terea.serveexchange.com^
 ||terepoligierese.sbs^
 ||tereyopli-gereyupi.lol^
+||tergesns.giize.com^
 ||teriar.cyou^
 ||terixa.online^
 ||terminal.evsahibibasvuru.com^
