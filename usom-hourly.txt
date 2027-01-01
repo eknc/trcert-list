@@ -15188,6 +15188,7 @@
 ||alipay-guvenli.ph^
 ||alipay-hepsiburada.ph^
 ||alirezaehv1.mariehv7.qzz.io^
+||alisveris-cepte-extra.ne101.site^
 ||alisveris-detay.com^
 ||alisveris-detayi.com^
 ||alisveris-guvende-10.sbs^
@@ -15210,6 +15211,7 @@
 ||alisveris-online-ozel-mobil-extra-tr.ozks443.site^
 ||alisveris-online-ozel-sadece-mobilde-tr.101estras.site^
 ||alisveris-online-ozel.cc.cd^
+||alisveris-sadece-online-tr.mobildes101.site^
 ||alisveris-sepet-detay-10.sbs^
 ||alisveris-sepet-detay.sbs^
 ||alisveris-sepet-guvende-10.sbs^
@@ -16809,6 +16811,7 @@
 ||avsarabakiralago.com^
 ||avsarabakiralama.net^
 ||avsarabakiralama.online^
+||avsarachizmetleri.com^
 ||avsaracinfilo.com^
 ||avsaracingelsin.com^
 ||avsaracinkurumsal.com^
@@ -16823,6 +16826,7 @@
 ||avsaracmerkezi.com^
 ||avsaractr.com^
 ||avsaracturkiye.com^
+||avsautoonline.com^
 ||avsbaerd.giize.com^
 ||avsbayi.com^
 ||avsbireysel.com^
@@ -16836,6 +16840,7 @@
 ||avscarkiralama.com^
 ||avscarline.com^
 ||avscarrental.net^
+||avscars.net^
 ||avscarsfilo.com^
 ||avscarturkey.com^
 ||avscarturkey.net^
@@ -16930,6 +16935,7 @@
 ||avskiralamafilo.online^
 ||avskiralamamerkezi.com^
 ||avskiralamanoktasi.com^
+||avskiralamaofisi.com^
 ||avskiralamatr.com^
 ||avskiralamayeri.com^
 ||avskiralik.com^
@@ -16992,6 +16998,7 @@
 ||avsskiirala.com^
 ||avsturkiye.com^
 ||avsturkiyefilo.com^
+||avsviprent.com^
 ||avsyaninda.com^
 ||avtu-aoly.myonlineportal.ch^
 ||avukateportal.org^
@@ -20462,6 +20469,7 @@
 ||cifcidenhalka.theworkpc.com^
 ||cifciproal.loseyourip.com^
 ||ciftcialinyudum.kozow.com^
+||ciftcifirsatlariyudumda.loseyourip.com^
 ||cifteyudum.loseyourip.com^
 ||cigifugeredese-piloaisada.lol^
 ||cigsafe.click^
@@ -21807,6 +21815,7 @@
 ||dijiitalincepte532.top^
 ||dijiitalkanal1163.sbs^
 ||dijiitalkanal122.sbs^
+||dijiitalkanal164323.sbs^
 ||dijiitalkanal19115.sbs^
 ||dijiitalkanal19235.sbs^
 ||dijiitalkanal202627.sbs^
@@ -23515,6 +23524,7 @@
 ||enuygunarabakiralama.com^
 ||enuygunarabakiralama.com.tr^
 ||enuygunarabakiralama.xyz^
+||enuygunarac.net^
 ||enuygunarackirala.com.tr^
 ||enuygunarackirala.xyz^
 ||enuygunarackiralamalar.com^
@@ -25038,6 +25048,7 @@
 ||firsaturunleral.com^
 ||firsaturunleral.net.tr^
 ||firsaturunlerisatis.xyz^
+||firsatyudumdaciftciler.gleeze.com^
 ||firsatzirmobilde.duckdns.org^
 ||firsonlmks.opik.net^
 ||firssatsadahhshad02.click^
@@ -33140,6 +33151,7 @@
 ||kocotomonlineodeme.com^
 ||kocotorent.com^
 ||kocotorent.net^
+||kocotorentcar.com^
 ||kocotorentcars.com^
 ||kocotorezervasyon.com^
 ||kocotorezervasyon.net^
@@ -33180,6 +33192,8 @@
 ||kolayarackirala.net^
 ||kolayarackiralama.net^
 ||kolaybirsekkilde.sbs^
+||kolaycarskirala.com.tr^
+||kolaycarskiralama.com.tr^
 ||kolaycasnedlkdmkdlrlr.duckdns.org^
 ||kolaydiploma.com^
 ||kolayfilokirala.com^
@@ -33196,6 +33210,7 @@
 ||kolayotokirala.com^
 ||kolayotokiralama.net^
 ||kolayotomotivfilo.com^
+||kolayotomotivkiralama.com.tr^
 ||kolayotorentacar.net^
 ||kolayotorentacar.online^
 ||kolaysepet.online^
@@ -33291,6 +33306,7 @@
 ||kooptrmgunbin.giize.com^
 ||kop-tan-al.duckdns.org^
 ||kopaaratfmrkled.blogdns.org^
+||koparatarmmakr.blogdns.org^
 ||koparatifmarkdel.blogsite.org^
 ||koparmatifmarket.blogdns.com^
 ||kope-rftlndkmerleri.dyndns-at-work.com^
@@ -33351,6 +33367,7 @@
 ||koprtifshop.blogsite.org^
 ||koprtmafmrtketlndmr.gets-it.net^
 ||kopru-bagla-t.myonlineportal.ch^
+||koptarmmrkad.blogspot.com^
 ||kopukluj.hali-yiklamasi.lol^
 ||kopyaciceksepeti.ph^
 ||koralansakadar.co^
@@ -35289,6 +35306,7 @@
 ||market-hizli-mobil-indirimler.duckdns.org^
 ||market-migros.bounceme.net^
 ||market-migros.ddns.net^
+||market-migros.duckdns.org^
 ||market-plus.online^
 ||market-web.cards^
 ||market-yapi.com^
@@ -36434,6 +36452,7 @@
 ||migros-sanal-marketim.vercel.app^
 ||migros-tr.com^
 ||migros-yilbasi.ddns.net^
+||migros-yilbasiozel.myddns.me^
 ||migros.bounceme.net^
 ||migros.myddns.me^
 ||migrosanal.github.io^
@@ -39576,6 +39595,7 @@
 ||ozeltrack-lifonsi-statik.myonlineportal.ch^
 ||ozeltrack-statik.myonlineportal.ch^
 ||ozenay.buzz^
+||ozfilo.com^
 ||ozguven.online^
 ||ozkent.gifts^
 ||ozlemcicekciliik.com^
@@ -41439,6 +41459,7 @@
 ||pttkargotakip.com.ph^
 ||pttkilometresorgusnoktasi.web.app^
 ||pttkmsorgu.com^
+||pttkmsorgucusu1.xyz^
 ||pttkolayklemekbakie.web.app^
 ||pttmerkez.vercel.app^
 ||pttonlinealisveris.com^
@@ -42077,6 +42098,7 @@
 ||ransokk.de^
 ||ranunculuscloud.lol^
 ||ranvsunuztvk.net^
+||ranvsunuztvks.site^
 ||rapid-craft567.com^
 ||rapid-maple-281.injaltransferwillgonabaid.workers.dev^
 ||rapidfilevault4.cyou^
@@ -42306,6 +42328,7 @@
 ||rendeburg.com^
 ||render-984.pages.dev^
 ||renfilo.com^
+||renfilo.online^
 ||renkc.boyala.shop^
 ||renklicicek.net^
 ||renkliticaret.com^
@@ -43568,6 +43591,7 @@
 ||sahibindenkargoiletisim.com^
 ||sahibindenkargoo.com^
 ||sahibindenkaskodestek.com^
+||sahibindenkaskoiletisim.com^
 ||sahibindenkaskomdestek.com^
 ||sahibindenkaskoodemenoktasi.duckdns.org^
 ||sahibindenler.shop^
@@ -43841,6 +43865,7 @@
 ||sbogovtr.xn--tt-8ja.net^
 ||sbosodemesistemi.org^
 ||sbosodemesistemim.org^
+||sbossagsg.sbs^
 ||sbsbsbsbsbs.sbs^
 ||sbseatw.sbs^
 ||sbshsdgshsbwws8.click^
@@ -45584,6 +45609,7 @@
 ||sorgupaneli.my^
 ||sorgupaneli.ph^
 ||sorgupaneli.rest^
+||sorgupaneli.space^
 ||sorgupaneli.vip^
 ||sorgupaneli.world^
 ||sorgupaneli1.click^
@@ -45921,6 +45947,7 @@
 ||stanbicfinanceug.com^
 ||stanblksrtm.com^
 ||standart-giris-ler.myonlineportal.ch^
+||stanley-termos-turkiye.com^
 ||stanley15.shop^
 ||stanley20.shop^
 ||stanleyindirim.duckdns.org^
@@ -47025,6 +47052,7 @@
 ||tarimmarketgece.blogdns.com^
 ||tarimmarketim.vercel.app^
 ||tarimmrketkoop.giize.com^
+||tarimozel.ddnsfree.com^
 ||tarimsapetti2.ooguy.com^
 ||tarimsgunlrskmp.duckdns.org^
 ||tarimtarimurun.giize.com^
@@ -48175,6 +48203,7 @@
 ||tmallcaqgpmtd.com^
 ||tmcnex.com^
 ||tmgmaiwwta.com^
+||tmoilkgunu.doomdns.com^
 ||tmoodemelercan.online^
 ||tmosalmevzular.com^
 ||tms.szbboys.co^
@@ -49620,6 +49649,7 @@
 ||tuvtrkk-aracmuayne.web.app^
 ||tuvtrkrandvualma.web.app^
 ||tuvtrkrandvubrdan.web.app^
+||tuvtrksefiritekkalem.xyz^
 ||tuvtruk.com^
 ||tuvtrukaracmuayne.web.app^
 ||tuvtrurkakdddsa.net^
@@ -52874,6 +52904,7 @@
 ||yilbasikampnyasi.bsvrprmsyn4353.online^
 ||yilbasikuruyemiscisi.com^
 ||yilbasinaozelkmpya.9821bsvrkmpnya.online^
+||yilbasindabunlarkacmaz.online^
 ||yilbasiozelfirsatlar.biz.tr^
 ||yilbasiozelfirsatlar.com.tr^
 ||yilbasiozelfirsatlar.info.tr^
