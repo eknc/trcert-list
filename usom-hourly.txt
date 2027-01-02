@@ -50477,6 +50477,7 @@
 ||vakifssank-tr.com^
 ||vakiifbankonline.org.ph^
 ||vakiifbnk.com^
+||vakiiifbn.com^
 ||vakitline.com^
 ||vakko.appmira.co^
 ||vakko.hesapkapama.com^
